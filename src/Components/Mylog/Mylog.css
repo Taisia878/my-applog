@@ -1,0 +1,32 @@
+body {
+    background: #e5e5e5;
+    font-family: Arial, sans-serif;
+  }
+  form {
+    width: 320px;
+    margin: 100px auto;
+    padding: 30px 25px;
+    background: #6554a1;
+    border-radius: 6px;
+    color: white;
+    text-align: center;  
+}
+
+input{
+    width: 270px;
+    height: 30px;
+    border-radius: 7px;
+    background-color: rgb(236, 246, 255);
+}
+img{
+    height: 150px;
+}
+#card{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+#but{
+    width: 70px;
+    background-color: rgb(214, 214, 255);
+}
